@@ -1,0 +1,108 @@
+@charset "UTF-8";
+/* CSS Document */
+
+
+body {
+  margin: 0;
+  line-height: 1.6;
+  font-family: sans-serif;
+}
+
+/* Typography */
+h1 { font-size: 4rem; text-transform: uppercase; }
+h2 { font-size: 2.6rem; font-style: italic; }
+h3 { font-size: 1.8rem; }
+h4 { font-size: 1.4rem; }
+
+p {
+  font-size: 1rem;
+  margin-top: 10px;
+}
+
+/* Caption text styling */
+.caption {
+  font-size: 0.8rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: gray;
+}
+
+/* Layout */
+.type-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 60px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.type-left { width: 55%; }
+
+.type-right {
+  width: 35%;
+  font-family: monospace;
+  font-size: 0.9rem;
+  color: gray;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #0f172a !important;
+}
+
+/* Lock navbar fonts so brand and links look identical on every page
+   regardless of which theme (.theme-a / .theme-b / .theme-c) the body uses */
+.navbar,
+.navbar .navbar-brand,
+.navbar .nav-link {
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+}
+
+.navbar-brand,
+.nav-link {
+  color: white !important;
+}
+
+.navbar-brand {
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.nav-link.active {
+  border-bottom: 2px solid gold;
+}
+
+/* Footer */
+.footer-atram {
+  background-color: #0f172a;
+  color: #cbd5e1;
+}
+
+.footer-atram a {
+  color: gold;
+  text-decoration: none;
+}
+
+.footer-atram a:hover {
+  text-decoration: underline;
+}
+
+/* Themes */
+.theme-a { font-family: 'DM Sans', sans-serif; }
+.theme-a h1, .theme-a h2, .theme-a h3, .theme-a h4 {
+  font-family: 'Fraunces', serif;
+}
+
+.theme-b { font-family: 'Jost', sans-serif; }
+.theme-b h1, .theme-b h2, .theme-b h3, .theme-b h4 {
+  font-family: 'Cormorant Garamond', serif;
+}
+
+.theme-c { font-family: 'Work Sans', sans-serif; }
+.theme-c h1, .theme-c h2, .theme-c h3, .theme-c h4 {
+  font-family: 'Work Sans', sans-serif;
+}
+.theme-c .caption {
+  font-family: 'Work Sans', sans-serif;
+}
